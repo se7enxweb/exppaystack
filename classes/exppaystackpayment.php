@@ -178,7 +178,9 @@ class expPaystackPayment extends eZPaymentCallbackChecker
         }
         if ( $completed || $this->paymentObject->approved() )
         {
-            // Confirmed before: the kernel completed the order (or is completing it) already
+            // Confirmed before: the kernel completed the order (or is completing it) already. Logged, so a second
+            // successful payment of the same order under another reference can be found and refunded.
+            $this->logger->writeTimedString( "reference $reference: order $orderID was confirmed before", 'confirm' );
             return $orderID;
         }
 
