@@ -184,6 +184,16 @@ class expPaystackPayment extends eZPaymentCallbackChecker
             return $orderID;
         }
 
+        // The callback and the webhook often arrive together, and each waited for Paystack's answer above: read
+        // the payment object again, so the one that comes second does not continue the workflow a second time
+        $fresh = eZPaymentObject::fetchByOrderID( $orderID );
+        if ( !$fresh instanceof eZPaymentObject || $fresh->approved() )
+        {
+            $this->logger->writeTimedString( "reference $reference: order $orderID was confirmed meanwhile", 'confirm' );
+            return $orderID;
+        }
+        $this->paymentObject = $fresh;
+
         $this->approvePayment( true );
 
         $statusID = (int)$this->ini->variable( 'OrderSettings', 'PaymentMadeOrderStatusID' );
