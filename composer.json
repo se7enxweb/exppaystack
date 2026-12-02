@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/exppaystack",
     "description": "Paystack payment gateway for the Exponential shop: inline Paystack checkout (cards, M-Pesa mobile money) as a kernel payment gateway of the shop/checkout payment workflow, with server-side verification on the callback, a signed webhook, and KES/USD and every other Paystack currency.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [
         "Exponential",
         "extension",
@@ -32,9 +32,10 @@
         "php": "^7.4 || ^8.0",
         "ext-curl": "*",
         "ext-json": "*",
-        "se7enxweb/exponential-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "exppaystack",
         "ezpublish-legacy-extension-name": "exppaystack"
     }
 }
