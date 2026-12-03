@@ -139,3 +139,5 @@ settings/design.ini.append.php     registers the design folder
 
 Questions and bug reports: <https://github.com/se7enxweb/exppaystack/issues>. Please never paste a secret key,
 a full webhook body with customer data, or a log with buyers' e-mail addresses into an issue.
+
+**Official status:** Officially Supported for Exponential 6.
