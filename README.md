@@ -9,7 +9,7 @@ between "Confirm order" and "Order receipt".
 - **Package:** [`se7enxweb/exppaystack`](https://packagist.org/packages/se7enxweb/exppaystack) on Packagist
 - **Source:** <https://github.com/se7enxweb/exppaystack>
 - **License:** GNU General Public License v2.0 or later ([LICENSE](LICENSE))
-- **Requires:** Exponential 6.x (any kernel with the shop's `ezpaymentgateway` workflow event), PHP 7.4 to 8.5 with
+- **Requires:** Exponential 6.x (any kernel with the shop's `ezpaymentgateway` workflow event), PHP 7.4 to 8.6 with
   `curl` and `json`, a Paystack account
 
 ## How it works, in one picture
