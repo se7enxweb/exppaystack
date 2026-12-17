@@ -10,7 +10,7 @@ Exponential 6.x. It uses only long-standing kernel shop classes (`eZRedirectGate
 to `shop/orderview/<id>` otherwise.
 
 **Which PHP versions?**
-7.4 to 8.5.
+7.4 to 8.6.
 
 **Do I need the webhook?**
 Strongly recommended. Without it, an order is completed only when the buyer's browser comes back to the callback.
